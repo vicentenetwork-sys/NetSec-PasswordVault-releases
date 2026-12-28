@@ -31,7 +31,7 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 | **Itens críticos** | Pedem a senha mestra de novo para mostrar ou copiar. |
 | **Auditoria** | Senhas fracas, repetidas e antigas, verificadas só no PC. |
 | **Registro de acessos** | Quando cada senha foi mostrada ou copiada, cifrado, por 90 dias. |
-| **Sincronização** | Entre os seus PCs, por um servidor seu na Cloudflare ou por uma pasta do OneDrive, do Google Drive ou da rede. |
+| **Sincronização** | Entre os seus PCs, por um servidor seu (na Cloudflare ou num PC em casa) ou por uma pasta do OneDrive, do Google Drive ou da rede. |
 | **Cofres compartilhados** | Convide pessoas para um cofre, com permissão de editar ou só ler. Quem sai perde o acesso, e o cofre troca de chave. |
 | **Controle por PC** | Escolha os cofres de cada PC, desconecte um PC perdido e defina um prazo sem conexão para bloquear e apagar a cópia dele. |
 | **Backup e exportação** | Backup diário automático, exportação cifrada com senha própria ou CSV. |
@@ -62,7 +62,10 @@ As telas usam dados de exemplo.
 
 ### Servidor (opcional)
 
-Para sincronizar sem OneDrive nem Google Drive e para compartilhar cofres, baixe também o `NetSec-PasswordVault-<versão>-servidor-cloudflare.zip` e siga o LEIA-ME. Ele publica o servidor na sua própria conta da Cloudflare, no plano grátis.
+Para sincronizar sem OneDrive nem Google Drive e para compartilhar cofres, baixe também um dos pacotes e siga o LEIA-ME:
+
+- `NetSec-PasswordVault-<versão>-servidor-cloudflare.zip`: na sua própria conta da Cloudflare, no plano grátis. É o mais simples.
+- `NetSec-PasswordVault-<versão>-servidor-casa.zip`: num PC com Windows que fique ligado, com uma porta publicada no roteador.
 
 Há também um zip portátil. Para conferir um arquivo baixado, compare o resultado de `Get-FileHash` com o `SHA256SUMS.txt` da versão.
 
