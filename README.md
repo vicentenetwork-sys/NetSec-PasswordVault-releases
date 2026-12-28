@@ -18,7 +18,7 @@
   <a href="#segurança">Segurança</a>
 </p>
 
-O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha com redes e TI: equipamentos, servidores, chaves SSH, SNMP, tokens de API e certificados. Os dados ficam cifrados no seu PC, sem cadastro e sem mensalidade.
+O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha com redes e TI: equipamentos, servidores, chaves SSH, SNMP, tokens de API e certificados. Os dados ficam cifrados no seu PC, sem mensalidade.
 
 ## Funções
 
@@ -31,7 +31,9 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 | **Itens críticos** | Pedem a senha mestra de novo para mostrar ou copiar. |
 | **Auditoria** | Senhas fracas, repetidas e antigas, verificadas só no PC. |
 | **Registro de acessos** | Quando cada senha foi mostrada ou copiada, cifrado, por 90 dias. |
-| **Sincronização** | Entre os seus PCs, por uma pasta do OneDrive, do Google Drive ou da rede. |
+| **Sincronização** | Entre os seus PCs, por um servidor seu na Cloudflare ou por uma pasta do OneDrive, do Google Drive ou da rede. |
+| **Cofres compartilhados** | Convide pessoas para um cofre, com permissão de editar ou só ler. Quem sai perde o acesso, e o cofre troca de chave. |
+| **Controle por PC** | Escolha os cofres de cada PC, desconecte um PC perdido e defina um prazo sem conexão para bloquear e apagar a cópia dele. |
 | **Backup e exportação** | Backup diário automático, exportação cifrada com senha própria ou CSV. |
 | **Importação** | KeePass (XML), Bitwarden (JSON), 1Password (1PUX) e CSV. |
 | **Extensão** | Preenche logins no Chrome e no Edge, só no endereço do item. |
@@ -46,6 +48,10 @@ As telas usam dados de exemplo.
 |---|---|
 | <img src="imagens/painel.png" alt="Painel"> | <img src="imagens/auditoria.png" alt="Auditoria de senhas"> |
 
+| Servidor e PCs | Cofre compartilhado |
+|---|---|
+| <img src="imagens/servidor.png" alt="Tela Servidor com os PCs conectados"> | <img src="imagens/pessoas.png" alt="Pessoas com acesso a um cofre"> |
+
 <p align="center"><img src="imagens/item-claro.png" alt="Tema claro" width="70%"></p>
 
 ## Instalar
@@ -54,11 +60,16 @@ As telas usam dados de exemplo.
 2. Abra o arquivo. Não precisa de administrador. O instalador não tem assinatura digital, então o Windows pode avisar que o editor é desconhecido.
 3. Crie a senha mestra e guarde o kit de recuperação. Sem um dos dois, ninguém consegue abrir o cofre.
 
+### Servidor (opcional)
+
+Para sincronizar sem OneDrive nem Google Drive e para compartilhar cofres, baixe também o `NetSec-PasswordVault-<versão>-servidor-cloudflare.zip` e siga o LEIA-ME. Ele publica o servidor na sua própria conta da Cloudflare, no plano grátis.
+
 Há também um zip portátil. Para conferir um arquivo baixado, compare o resultado de `Get-FileHash` com o `SHA256SUMS.txt` da versão.
 
 ## Segurança
 
 - Tudo é cifrado com AES-256-GCM. A senha mestra passa pelo Argon2id e não é gravada.
+- O servidor só guarda blocos cifrados. A senha mestra e as chaves nunca são enviadas; ele vê tamanhos, horários e quais PCs se conectam.
 - O cofre bloqueia por tempo sem uso e junto com o Windows.
 - A cópia instalada procura versões novas nesta página e confere o SHA-256 antes de instalar.
 - Um programa malicioso no PC com o cofre aberto consegue ler o que o app lê. Nenhum cofre de senhas protege disso.
