@@ -1,0 +1,70 @@
+<p align="center">
+  <img src="imagens/banner.png" alt="NetSec Password Vault: cofre de senhas para profissionais de redes e TI" width="100%">
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/vicentenetwork-sys/NetSec-PasswordVault-releases?label=vers%C3%A3o&color=0078D4&labelColor=1c1c1c" alt="Versão"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-1c1c1c?labelColor=0d1215" alt="Windows 10 e 11">
+  <img src="https://img.shields.io/badge/navegador-Chrome%20%7C%20Edge-1c1c1c?labelColor=0d1215" alt="Extensão para Chrome e Edge">
+  <img src="https://img.shields.io/badge/cifra-AES--256--GCM-0078D4?labelColor=0d1215" alt="AES-256-GCM">
+  <img src="https://img.shields.io/badge/idioma-portugu%C3%AAs-1c1c1c?labelColor=0d1215" alt="Idioma: português">
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><b>Baixar a versão mais nova</b></a> ·
+  <a href="#funções">Funções</a> ·
+  <a href="#fotos">Fotos</a> ·
+  <a href="#instalar">Instalar</a> ·
+  <a href="#segurança">Segurança</a>
+</p>
+
+O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha com redes e TI: equipamentos, servidores, chaves SSH, SNMP, tokens de API e certificados. Os dados ficam cifrados no seu PC, sem cadastro e sem mensalidade.
+
+## Funções
+
+| Recurso | O que faz |
+|---|---|
+| **Vários cofres** | Cada cofre tem a própria chave, com pastas, etiquetas, favoritos, busca, lixeira e histórico de cada campo. |
+| **Tipos de TI** | Equipamento, servidor, chave SSH, SNMP v2 e v3, token de API e certificado com aviso de vencimento. |
+| **TOTP e gerador** | Códigos de verificação em duas etapas e gerador de senhas. |
+| **Desbloqueio** | Senha mestra, Windows Hello depois dela, arquivo-chave opcional e kit de recuperação. |
+| **Itens críticos** | Pedem a senha mestra de novo para mostrar ou copiar. |
+| **Auditoria** | Senhas fracas, repetidas e antigas, verificadas só no PC. |
+| **Registro de acessos** | Quando cada senha foi mostrada ou copiada, cifrado, por 90 dias. |
+| **Sincronização** | Entre os seus PCs, por uma pasta do OneDrive, do Google Drive ou da rede. |
+| **Backup e exportação** | Backup diário automático, exportação cifrada com senha própria ou CSV. |
+| **Importação** | KeePass (XML), Bitwarden (JSON), 1Password (1PUX) e CSV. |
+| **Extensão** | Preenche logins no Chrome e no Edge, só no endereço do item. |
+
+## Fotos
+
+As telas usam dados de exemplo.
+
+<p align="center"><img src="imagens/item.png" alt="Um equipamento aberto no cofre" width="100%"></p>
+
+| Painel | Auditoria de senhas |
+|---|---|
+| <img src="imagens/painel.png" alt="Painel"> | <img src="imagens/auditoria.png" alt="Auditoria de senhas"> |
+
+<p align="center"><img src="imagens/item-claro.png" alt="Tema claro" width="70%"></p>
+
+## Instalar
+
+1. Baixe o `NetSec-PasswordVault-Setup-<versão>.exe` na [versão mais nova](../../releases/latest).
+2. Abra o arquivo. Não precisa de administrador. O instalador não tem assinatura digital, então o Windows pode avisar que o editor é desconhecido.
+3. Crie a senha mestra e guarde o kit de recuperação. Sem um dos dois, ninguém consegue abrir o cofre.
+
+Há também um zip portátil. Para conferir um arquivo baixado, compare o resultado de `Get-FileHash` com o `SHA256SUMS.txt` da versão.
+
+## Segurança
+
+- Tudo é cifrado com AES-256-GCM. A senha mestra passa pelo Argon2id e não é gravada.
+- O cofre bloqueia por tempo sem uso e junto com o Windows.
+- A cópia instalada procura versões novas nesta página e confere o SHA-256 antes de instalar.
+- Um programa malicioso no PC com o cofre aberto consegue ler o que o app lê. Nenhum cofre de senhas protege disso.
+
+## Licença
+
+© 2026 Reginaldo A. Vicente. Todos os direitos reservados.
+
+Gratuito para uso pessoal e comercial. Não é permitido modificar, descompilar, copiar ou publicar o código-fonte, nem redistribuir versões alteradas ou vender o aplicativo. O software é fornecido "no estado em que se encontra", sem garantias.
