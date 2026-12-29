@@ -36,10 +36,12 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 | **Sincronização** | Entre os seus PCs, por um servidor seu (na Cloudflare ou num PC em casa) ou por uma pasta do OneDrive, do Google Drive ou da rede. |
 | **Cofres compartilhados** | Convide pessoas para um cofre, com permissão de editar ou só ler. Quem sai perde o acesso, e o cofre troca de chave. |
 | **Controle por PC** | Escolha os cofres de cada PC, desconecte um PC perdido e defina um prazo sem conexão para bloquear e apagar a cópia dele. |
-| **Backup e exportação** | Backup diário automático, exportação cifrada com senha própria ou CSV. |
-| **Importação** | KeePass (XML), Bitwarden (JSON), 1Password (1PUX) e CSV. |
-| **Acesso rápido** | Ctrl+Shift+Espaço, em qualquer programa, para buscar e copiar. |
-| **Extensão** | Mostra o item no campo de login no Chrome e no Edge e oferece guardar logins novos. |
+| **Backup e exportação** | Backup diário automático em dois lugares, com cópias semanais e mensais; exportação cifrada com senha própria ou CSV. |
+| **Importação** | KeePass (XML), Bitwarden (JSON), 1Password (1PUX) e CSV, com a conferência do que entrou e do que ficou de fora. |
+| **Certificados** | Lê .pem, .crt, .cer e .pfx, confere a chave privada e lista por vencimento. Tudo no PC. |
+| **Lixeira** | Restaura itens e cofres, ou apaga de vez, com o histórico, em todos os PCs. |
+| **Acesso rápido** | Ctrl+Shift+Espaço, em qualquer programa, para buscar, copiar ou digitar a senha no programa que estava aberto. |
+| **Extensão** | Mostra o item no campo de login no Chrome e no Edge e oferece guardar logins novos. Gera senhas para sites, equipamentos e SNMP. |
 
 ## Fotos
 
@@ -80,7 +82,7 @@ Há também um zip portátil. Para conferir um arquivo baixado, compare o result
 - A extensão pede acesso a todos os sites para aparecer nos campos de login. As senhas do cofre ficam no app e só saem quando você escolhe um item.
 - O servidor só guarda blocos cifrados. A senha mestra e as chaves nunca são enviadas; ele vê tamanhos, horários e quais PCs se conectam.
 - O cofre bloqueia por tempo sem uso e junto com o Windows.
-- O app, instalado ou portátil, procura versões novas nesta página e confere o SHA-256 antes de instalar.
+- O app, instalado ou portátil, procura versões novas nesta página. A partir da 1.5.0, só instala uma atualização com a assinatura do autor, além de conferir o SHA-256.
 - Os ícones dos logins vêm direto de cada site, que vê o seu IP como numa visita. Dá para desligar em Configurações.
 - Um programa malicioso no PC com o cofre aberto consegue ler o que o app lê. Nenhum cofre de senhas protege disso.
 
