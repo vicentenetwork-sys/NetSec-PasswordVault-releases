@@ -24,7 +24,7 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 
 | Recurso | O que faz |
 |---|---|
-| **Vários cofres** | Cada cofre tem a própria chave, com pastas, etiquetas, favoritos, busca, lixeira e histórico de cada campo. |
+| **Vários cofres** | Cada cofre tem a própria chave, com pastas, etiquetas, favoritos, campos próprios, busca, lixeira e histórico de cada campo. |
 | **Tipos de TI** | Equipamento, servidor, chave SSH, SNMP v2 e v3, token de API e certificado com aviso de vencimento. |
 | **TOTP e gerador** | Códigos de verificação em duas etapas e gerador de senhas. |
 | **Desbloqueio** | Senha mestra, Windows Hello depois dela, arquivo-chave opcional e kit de recuperação. |
@@ -36,7 +36,9 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 | **Controle por PC** | Escolha os cofres de cada PC, desconecte um PC perdido e defina um prazo sem conexão para bloquear e apagar a cópia dele. |
 | **Backup e exportação** | Backup diário automático, exportação cifrada com senha própria ou CSV. |
 | **Importação** | KeePass (XML), Bitwarden (JSON), 1Password (1PUX) e CSV. |
-| **Extensão** | Preenche logins no Chrome e no Edge, só no endereço do item. |
+| **Conectar** | Abre SSH, área de trabalho remota ou o site do item, com a senha já copiada. |
+| **Acesso rápido** | Ctrl+Shift+Espaço, em qualquer programa, para buscar e copiar. |
+| **Extensão** | Mostra o item no campo de login no Chrome e no Edge e oferece guardar logins novos. |
 
 ## Fotos
 
@@ -72,6 +74,7 @@ Há também um zip portátil. Para conferir um arquivo baixado, compare o result
 ## Segurança
 
 - Tudo é cifrado com AES-256-GCM. A senha mestra passa pelo Argon2id e não é gravada.
+- A extensão pede acesso a todos os sites para aparecer nos campos de login. As senhas do cofre ficam no app e só saem quando você escolhe um item.
 - O servidor só guarda blocos cifrados. A senha mestra e as chaves nunca são enviadas; ele vê tamanhos, horários e quais PCs se conectam.
 - O cofre bloqueia por tempo sem uso e junto com o Windows.
 - A cópia instalada procura versões novas nesta página e confere o SHA-256 antes de instalar.
