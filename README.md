@@ -24,8 +24,10 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 
 | Recurso | O que faz |
 |---|---|
-| **Vários cofres** | Cada cofre tem a própria chave, com pastas, etiquetas, favoritos, campos próprios, busca, lixeira e histórico de cada campo. |
-| **Tipos de TI** | Equipamento, servidor, chave SSH, SNMP v2 e v3, token de API e certificado com aviso de vencimento. |
+| **Vários cofres** | Cada cofre tem a própria chave, com pastas, favoritos, busca, lixeira e histórico de cada campo. |
+| **Etiquetas** | Com cor, uma dentro da outra (`cliente/acme`) e filtros combinados. |
+| **Tipos de item** | Login, equipamento, servidor, chave SSH, SNMP v2 e v3, token de API, certificado com aviso de vencimento, Wi-Fi, VPN, banco de dados, licença e nota segura. |
+| **Campos do seu jeito** | Crie, renomeie, reordene e separe em seções. Cada item pode ter vários sites e endereços, com a regra de onde preencher. |
 | **TOTP e gerador** | Códigos de verificação em duas etapas e gerador de senhas. |
 | **Desbloqueio** | Senha mestra, Windows Hello depois dela, arquivo-chave opcional e kit de recuperação. |
 | **Itens críticos** | Pedem a senha mestra de novo para mostrar ou copiar. |
@@ -36,7 +38,6 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 | **Controle por PC** | Escolha os cofres de cada PC, desconecte um PC perdido e defina um prazo sem conexão para bloquear e apagar a cópia dele. |
 | **Backup e exportação** | Backup diário automático, exportação cifrada com senha própria ou CSV. |
 | **Importação** | KeePass (XML), Bitwarden (JSON), 1Password (1PUX) e CSV. |
-| **Conectar** | Abre SSH, área de trabalho remota ou o site do item, com a senha já copiada. |
 | **Acesso rápido** | Ctrl+Shift+Espaço, em qualquer programa, para buscar e copiar. |
 | **Extensão** | Mostra o item no campo de login no Chrome e no Edge e oferece guardar logins novos. |
 
@@ -50,11 +51,13 @@ As telas usam dados de exemplo.
 |---|---|
 | <img src="imagens/painel.png" alt="Painel"> | <img src="imagens/auditoria.png" alt="Auditoria de senhas"> |
 
+| Editar um item (tema claro) | Escolher o tipo |
+|---|---|
+| <img src="imagens/item-claro.png" alt="Formulário de um item no tema claro"> | <img src="imagens/tipos.png" alt="Tela para escolher o tipo do item"> |
+
 | Servidor e PCs | Cofre compartilhado |
 |---|---|
 | <img src="imagens/servidor.png" alt="Tela Servidor com os PCs conectados"> | <img src="imagens/pessoas.png" alt="Pessoas com acesso a um cofre"> |
-
-<p align="center"><img src="imagens/item-claro.png" alt="Tema claro" width="70%"></p>
 
 ## Instalar
 
@@ -77,7 +80,8 @@ Há também um zip portátil. Para conferir um arquivo baixado, compare o result
 - A extensão pede acesso a todos os sites para aparecer nos campos de login. As senhas do cofre ficam no app e só saem quando você escolhe um item.
 - O servidor só guarda blocos cifrados. A senha mestra e as chaves nunca são enviadas; ele vê tamanhos, horários e quais PCs se conectam.
 - O cofre bloqueia por tempo sem uso e junto com o Windows.
-- A cópia instalada procura versões novas nesta página e confere o SHA-256 antes de instalar.
+- O app, instalado ou portátil, procura versões novas nesta página e confere o SHA-256 antes de instalar.
+- Os ícones dos logins vêm direto de cada site, que vê o seu IP como numa visita. Dá para desligar em Configurações.
 - Um programa malicioso no PC com o cofre aberto consegue ler o que o app lê. Nenhum cofre de senhas protege disso.
 
 ## Licença
