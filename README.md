@@ -38,7 +38,8 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 | **Controle por aparelho** | Escolha os cofres de cada PC, mande apagar o cofre de um aparelho perdido, veja quando ele confirmou e quais senhas trocar. Um prazo sem conexão pode bloquear e apagar a cópia. |
 | **Etiqueta com QR** | Imprima uma etiqueta para colar no equipamento. O QR leva só um código, sem senha nem endereço. |
 | **Backup e exportação** | Backup diário automático em dois lugares, com cópias semanais e mensais; exportação cifrada com senha própria ou CSV. |
-| **Importação** | KeePass (XML), Bitwarden (JSON), 1Password (1PUX) e CSV, com a conferência do que entrou e do que ficou de fora. |
+| **Passkeys** | Criar e entrar em sites sem senha no Chrome e no Edge, com a chave guardada no cofre. |
+| **Importação** | KeePass (XML), Bitwarden (JSON, com as passkeys), 1Password (1PUX), arquivo padrão CXF e CSV, com a conferência do que entrou e do que ficou de fora. |
 | **Certificados** | Lê .pem, .crt, .cer e .pfx, confere a chave privada e lista por vencimento. Tudo no PC. |
 | **Lixeira** | Restaura itens e cofres, ou apaga de vez, com o histórico, em todos os PCs. |
 | **Acesso rápido** | Ctrl+Shift+Espaço, em qualquer programa, para buscar, copiar ou digitar a senha no programa que estava aberto. |
