@@ -35,7 +35,8 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 | **Registro de acessos** | Quando cada senha foi mostrada ou copiada, cifrado, por 90 dias. |
 | **Sincronização** | Entre os seus PCs, por um servidor seu (na Cloudflare ou num PC em casa) ou por uma pasta do OneDrive, do Google Drive ou da rede. |
 | **Cofres compartilhados** | Convide pessoas para um cofre, com permissão de editar ou só ler. Quem sai perde o acesso, e o cofre troca de chave. |
-| **Controle por PC** | Escolha os cofres de cada PC, desconecte um PC perdido e defina um prazo sem conexão para bloquear e apagar a cópia dele. |
+| **Controle por aparelho** | Escolha os cofres de cada PC, mande apagar o cofre de um aparelho perdido, veja quando ele confirmou e quais senhas trocar. Um prazo sem conexão pode bloquear e apagar a cópia. |
+| **Etiqueta com QR** | Imprima uma etiqueta para colar no equipamento. O QR leva só um código, sem senha nem endereço. |
 | **Backup e exportação** | Backup diário automático em dois lugares, com cópias semanais e mensais; exportação cifrada com senha própria ou CSV. |
 | **Importação** | KeePass (XML), Bitwarden (JSON), 1Password (1PUX) e CSV, com a conferência do que entrou e do que ficou de fora. |
 | **Certificados** | Lê .pem, .crt, .cer e .pfx, confere a chave privada e lista por vencimento. Tudo no PC. |
