@@ -28,11 +28,13 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 | **Etiquetas** | Com cor, uma dentro da outra (`cliente/acme`) e filtros combinados. |
 | **Tipos de item** | Login, equipamento, servidor, chave SSH, SNMP v2 e v3, token de API, certificado, cartão de crédito, conta de banco, Wi-Fi, VPN, banco de dados, licença e nota segura. |
 | **Campos do seu jeito** | Crie, renomeie, reordene e separe em seções. Cada item pode ter vários sites e endereços, com a regra de onde preencher. |
+| **Modelos** | Salve um item como modelo e crie outros iguais. Você escolhe o que já vem preenchido; senhas nunca vão junto. |
+| **Arquivar** | Tira um item da lista, da busca e do preenchimento, sem apagar. |
 | **TOTP e gerador** | Códigos de verificação em duas etapas e gerador de senhas. |
 | **Desbloqueio** | Senha mestra, Windows Hello ou um PIN depois dela, arquivo-chave opcional e kit de recuperação. |
 | **Itens críticos** | Pedem a senha mestra de novo para mostrar ou copiar. |
 | **Auditoria** | Senhas fracas, repetidas, antigas e de fábrica, SNMP public, MD5, DES, http e telnet. Tudo verificado no PC. |
-| **Senhas vazadas** | Compara com a lista pública do Have I Been Pwned, só quando você clica e sem enviar a senha. |
+| **Senhas vazadas** | Compara com a lista pública do Have I Been Pwned, só quando você clica e sem enviar a senha. O alerta fica no item até a troca. |
 | **Vencimentos e trocas** | Avisa com 30, 7 e 1 dia, mesmo bloqueado. Prazo de troca por senha, e a anterior à vista até a nova ser confirmada. |
 | **Registro de acessos** | Quando cada senha foi mostrada ou copiada, cifrado, por 90 dias. |
 | **Sincronização** | Entre os seus PCs, por um servidor seu (na Cloudflare ou num PC em casa) ou por uma pasta do OneDrive, do Google Drive ou da rede. |
