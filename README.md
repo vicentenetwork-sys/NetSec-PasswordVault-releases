@@ -30,7 +30,7 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 | **Campos do seu jeito** | Crie, renomeie, reordene e separe em seções. Cada item pode ter vários sites e endereços, com a regra de onde preencher. |
 | **Modelos** | Salve um item como modelo e crie outros iguais. Você escolhe o que já vem preenchido; senhas nunca vão junto. |
 | **Arquivar** | Tira um item da lista, da busca e do preenchimento, sem apagar. |
-| **TOTP e gerador** | Códigos de verificação em duas etapas e gerador de senhas. |
+| **TOTP e gerador** | Códigos de verificação em duas etapas e gerador de senhas, com uma opção fácil de digitar para as que você digita à mão. |
 | **Desbloqueio** | Senha mestra, Windows Hello ou um PIN depois dela, arquivo-chave opcional e kit de recuperação. |
 | **Itens críticos** | Pedem a senha mestra de novo para mostrar ou copiar. |
 | **Auditoria** | Senhas fracas, repetidas, antigas e de fábrica, SNMP public, MD5, DES, http e telnet. Tudo verificado no PC. |
