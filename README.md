@@ -26,24 +26,26 @@ O **NetSec Password Vault** guarda as credenciais do dia a dia de quem trabalha 
 |---|---|
 | **Vários cofres** | Cada cofre tem a própria chave, com pastas, favoritos, busca, lixeira e histórico de cada campo. |
 | **Etiquetas** | Com cor, uma dentro da outra (`cliente/acme`) e filtros combinados. |
-| **Tipos de item** | Login, equipamento, servidor, chave SSH, SNMP v2 e v3, token de API, certificado com aviso de vencimento, Wi-Fi, VPN, banco de dados, licença e nota segura. |
+| **Tipos de item** | Login, equipamento, servidor, chave SSH, SNMP v2 e v3, token de API, certificado, cartão de crédito, conta de banco, Wi-Fi, VPN, banco de dados, licença e nota segura. |
 | **Campos do seu jeito** | Crie, renomeie, reordene e separe em seções. Cada item pode ter vários sites e endereços, com a regra de onde preencher. |
 | **TOTP e gerador** | Códigos de verificação em duas etapas e gerador de senhas. |
-| **Desbloqueio** | Senha mestra, Windows Hello depois dela, arquivo-chave opcional e kit de recuperação. |
+| **Desbloqueio** | Senha mestra, Windows Hello ou um PIN depois dela, arquivo-chave opcional e kit de recuperação. |
 | **Itens críticos** | Pedem a senha mestra de novo para mostrar ou copiar. |
-| **Auditoria** | Senhas fracas, repetidas e antigas, verificadas só no PC. |
+| **Auditoria** | Senhas fracas, repetidas, antigas e de fábrica, SNMP public, MD5, DES, http e telnet. Tudo verificado no PC. |
+| **Senhas vazadas** | Compara com a lista pública do Have I Been Pwned, só quando você clica e sem enviar a senha. |
+| **Vencimentos e trocas** | Avisa com 30, 7 e 1 dia, mesmo bloqueado. Prazo de troca por senha, e a anterior à vista até a nova ser confirmada. |
 | **Registro de acessos** | Quando cada senha foi mostrada ou copiada, cifrado, por 90 dias. |
 | **Sincronização** | Entre os seus PCs, por um servidor seu (na Cloudflare ou num PC em casa) ou por uma pasta do OneDrive, do Google Drive ou da rede. |
 | **Cofres compartilhados** | Convide pessoas para um cofre, com permissão de editar ou só ler. Quem sai perde o acesso, e o cofre troca de chave. |
 | **Controle por aparelho** | Escolha os cofres de cada PC, mande apagar o cofre de um aparelho perdido, veja quando ele confirmou e quais senhas trocar. Um prazo sem conexão pode bloquear e apagar a cópia. |
 | **Etiqueta com QR** | Imprima uma etiqueta para colar no equipamento. O QR leva só um código, sem senha nem endereço. |
-| **Backup e exportação** | Backup diário automático em dois lugares, com cópias semanais e mensais; exportação cifrada com senha própria ou CSV. |
+| **Backup e exportação** | Backup diário automático em dois lugares, com cópias semanais e mensais; exportação cifrada com senha própria ou CSV. Um teste abre o backup mais novo e confere o kit. |
 | **Passkeys** | Criar e entrar em sites sem senha no Chrome e no Edge, com a chave guardada no cofre. |
 | **Importação** | KeePass (XML), Bitwarden (JSON, com as passkeys), 1Password (1PUX), arquivo padrão CXF e CSV, com a conferência do que entrou e do que ficou de fora. |
 | **Certificados** | Lê .pem, .crt, .cer e .pfx, confere a chave privada e lista por vencimento. Tudo no PC. |
 | **Lixeira** | Restaura itens e cofres, ou apaga de vez, com o histórico, em todos os PCs. |
 | **Acesso rápido** | Ctrl+Shift+Espaço, em qualquer programa, para buscar, copiar ou digitar a senha no programa que estava aberto. |
-| **Extensão** | Mostra o item no campo de login no Chrome e no Edge e oferece guardar logins novos. Gera senhas para sites, equipamentos e SNMP. |
+| **Extensão** | Mostra o item no campo de login no Chrome e no Edge e oferece guardar logins novos. Preenche cartões nas lojas. Gera senhas para sites, equipamentos e SNMP. |
 
 ## Fotos
 
